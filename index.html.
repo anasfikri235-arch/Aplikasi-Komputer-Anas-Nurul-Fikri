@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Tugas Aplikasi Komputer — Anas Nurul Fikri</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 720px; margin: 40px auto; line-height: 1.6; padding: 0 16px; }
+    h1 { margin-bottom: 8px; }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <h1>Tugas Aplikasi Komputer (EMT)</h1>
+  <p>Nama: Anas Nurul Fikri | NIM: 25030630037</p>
+  <p>Lihat dokumentasi lengkap pada <a href="./README.md">README.md</a> atau buka berkas PDF hasil akhir di bawah ini:</p>
+  <ul>
+    <li><a href="./TugasAplikom2Anas25030630037.pdf">Tugas Aplikom 2 (PDF)</a></li>
+    <li><a href="./TugasAplikom3Anas25030630037.pdf">Tugas Aplikom 3 (PDF)</a></li>
+    <li><a href="./TugasAplikom4Anas25030630037.pdf">Tugas Aplikom 4 (PDF)</a></li>
+    <li><a href="./TugasAplikom5Anas25030630037.pdf">Tugas Aplikom 5 (PDF)</a></li>
+    <li><a href="./TugasAplikom6Anas25030630037.pdf">Tugas Aplikom 6 (PDF)</a></li>
+    <li><a href="./TugasAplikom7Anas25030630037.pdf">Tugas Aplikom 7 (PDF)</a></li>
+    <li><a href="./TugasAplikom8Anas25030630037.pdf">Tugas Aplikom 8 (PDF)</a></li>
+  </ul>
+</body>
+</html>
